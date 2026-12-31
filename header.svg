@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 226" width="900" height="226" role="img" aria-labelledby="title">
-<title id="title">Hi, I'm Karvalien — CS Student • Roblox Game Dev — Building Era Heist &amp; Cursed Auction</title>
+<title id="title">Hi, I'm Karvalien — Game Dev • 3D Environments • CS Student — Building Era Heist &amp; Cursed Auction</title>
 <defs>
   <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="1" fill="#9eeafd" opacity=".105"/></pattern>
   <radialGradient id="glow" cy="0%" r="86%"><stop stop-color="#102933"/><stop offset="1" stop-color="#0a0a0c"/></radialGradient>
@@ -17,7 +17,7 @@
 <rect width="900" height="226" rx="18" fill="url(#dots)"/>
 <path d="M26 45V26H45 M855 26H874V45 M26 181V200H45 M855 200H874V181" stroke="#22d3ee" opacity=".55" fill="none" stroke-width="2"/>
 <g text-anchor="middle">
-<text x="450" y="54" font-family="monospace" font-size="19" letter-spacing="2" fill="#a7c3ce">CS Student • Roblox Game Dev</text>
+<text x="450" y="54" font-family="monospace" font-size="19" letter-spacing="2" fill="#a7c3ce">Game Dev • 3D Environments • CS Student</text>
 <text x="450" y="124" font-family="Arial, sans-serif" font-weight="700" font-size="62" letter-spacing="-2.5" fill="#f6f8fa">Hi, I'm <tspan fill="#22d3ee">Karvalien</tspan></text>
 <text x="450" y="174" clip-path="url(#typing)" textLength="490" lengthAdjust="spacingAndGlyphs" font-family="monospace" font-size="23" fill="#d2dbe4">Building Era Heist &amp; Cursed Auction</text>
 </g>

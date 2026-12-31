@@ -1,25 +1,23 @@
 <p align="center">
-  <img src="./header.svg" width="100%" alt="Hi, I'm Karvalien — CS Student • Roblox Game Dev — Building Era Heist &amp; Cursed Auction">
+  <img src="https://cdn.jsdelivr.net/gh/Karvalien/Karvalien@main/header.svg?v=2" width="100%" alt="Hi, I'm Karvalien — Game Dev • 3D Environments • CS Student — Building Era Heist &amp; Cursed Auction">
 </p>
 
 ### About me
 
-I'm a Computer Science student focused on Roblox game development, world design, and C++.  
-I build maps and stylized multiplayer experiences with **Roblox Studio** and **Rojo**.
+I'm a Computer Science student focused on game development, 3D environments, and C++.  
+I build stylized worlds in **Blender** and develop multiplayer games with **Luau** and **Rojo**.
 
 ### Featured projects
 
-**Era Heist** · `Roblox Studio` `Rojo`  
-A stylized Roblox tycoon where players travel between eras, build on islands, and steal from rival players across a connected world.
+**Era Heist** — A stylized tycoon and stealing game where players travel through time across a world of interconnected islands.
 
-**Cursed Auction [CO-OP]** · `Roblox Studio` `Rojo`  
-A co-op horror comedy where your team has to sell a haunted statue. Keep the curse under control without making the bidders suspicious.
+**Cursed Auction [CO-OP]** — A co-op comedy horror game where you sell a haunted statue while keeping the curse under control and suspicion low.
 
 ### Tech stack
 
 <p>
   <img alt="Luau" src="https://img.shields.io/badge/Luau-121216?style=for-the-badge&amp;logo=lua&amp;logoColor=22D3EE">
-  <img alt="Roblox Studio" src="https://img.shields.io/badge/Roblox%20Studio-121216?style=for-the-badge&amp;logo=robloxstudio&amp;logoColor=22D3EE">
+  <img alt="Blender" src="https://img.shields.io/badge/Blender-121216?style=for-the-badge&amp;logo=blender&amp;logoColor=22D3EE">
   <img alt="Rojo" src="https://img.shields.io/badge/Rojo-121216?style=for-the-badge">
   <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-121216?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=22D3EE">
   <img alt="Git" src="https://img.shields.io/badge/Git-121216?style=for-the-badge&amp;logo=git&amp;logoColor=22D3EE">
